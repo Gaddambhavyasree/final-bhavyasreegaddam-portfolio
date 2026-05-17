@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap');
+/* NAVBAR */
+.navbar{
+    width:100%;
+    height:90px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 80px;
+
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+
+    background:rgba(255,255,255,0.03);
+    backdrop-filter:blur(10px);
+
+    border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+/* LOGO */
+.logo{
+    color:white;
+    font-size:32px;
+    font-weight:800;
+    letter-spacing:3px;
+
+    cursor:pointer;
+
+    text-shadow:
+    0 0 5px #00ff99,
+    0 0 10px #00ff99;
+}
+
+/* NAV LINKS CONTAINER */
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:35px;
+}
+
+/* NAV LINKS */
+.nav-links a{
+    position:relative;
+
+    color:#d7d7d7;
+    text-decoration:none;
+
+    font-size:17px;
+    font-weight:600;
+    letter-spacing:1px;
+
+    transition:0.3s ease;
+}
+
+/* HOVER EFFECT */
+.nav-links a:hover{
+    color:#00ff99;
+
+    text-shadow:
+    0 0 5px #00ff99,
+    0 0 10px #00ff99;
+}
+
+/* UNDERLINE ANIMATION */
+.nav-links a::after{
+
+    content:'';
+
+    position:absolute;
+    left:0;
+    bottom:-8px;
+
+    width:0%;
+    height:2px;
+
+    background:#00ff99;
+
+    transition:0.4s ease;
+}
+
+/* HOVER UNDERLINE */
+.nav-links a:hover::after{
+    width:100%;
+}

@@ -1,0 +1,402 @@
+/* ExperienceHonors.css */
+
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap");
+
+.experience-section {
+  padding: 70px 50px;
+
+  background:
+    radial-gradient(circle at top left, rgba(0,255,120,0.05), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(0,140,255,0.05), transparent 30%),
+    linear-gradient(
+      135deg,
+      #030817 0%,
+      #07112a 100%
+    );
+
+  min-height: 100vh;
+
+  overflow: hidden;
+}
+
+/* ================= HEADER ================= */
+
+.section-header{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-bottom: 70px;
+}
+
+.section-tag {
+  position: relative;
+
+  display: inline-block;
+
+  color: #ffffff;
+
+  letter-spacing: 2px;
+
+  font-size: 5rem;
+
+  text-align: center;
+
+  font-family: 'Cormorant Garamond', serif;
+
+  font-weight: 700;
+
+  margin-bottom: 18px;
+
+  text-shadow:
+    0 0 10px rgba(255,255,255,0.15),
+    0 0 25px rgba(255,255,255,0.08);
+}
+
+/* glowing green underline */
+
+.section-tag::after{
+  content: "";
+
+  position: absolute;
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  bottom: -14px;
+
+  width: 220px;
+
+  height: 4px;
+
+  border-radius: 50px;
+
+  background: linear-gradient(
+    to right,
+    transparent,
+    #00ff88,
+    transparent
+  );
+
+  box-shadow:
+    0 0 12px rgba(0,255,136,0.7);
+}
+
+/* ================= GRID ================= */
+
+.experience-grid {
+  display: grid;
+
+  grid-template-columns: 1.5fr 0.95fr;
+
+  gap: 40px;
+}
+
+.experience-left {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* ================= CARDS ================= */
+
+.exp-card,
+.achievement-card {
+
+  background: linear-gradient(
+    145deg,
+    rgba(12, 20, 44, 0.95),
+    rgba(4, 10, 24, 0.95)
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 28px;
+
+  padding: 32px;
+
+  position: relative;
+
+  overflow: hidden;
+
+  transition: all 0.45s ease;
+
+  box-shadow:
+    0 0 0 1px rgba(255,255,255,0.03),
+    0 15px 40px rgba(0,0,0,0.35);
+
+  backdrop-filter: blur(12px);
+}
+
+.exp-card:hover,
+.achievement-card:hover{
+  transform: translateY(-10px);
+
+  border-color: rgba(0,255,136,0.35);
+
+  box-shadow:
+    0 0 25px rgba(0,255,136,0.08),
+    0 20px 45px rgba(0,0,0,0.45);
+}
+
+.highlight {
+  border: 1px solid rgba(0,255,136,0.4);
+
+  box-shadow:
+    0 0 25px rgba(0,255,136,0.08);
+}
+
+.exp-card {
+  display: flex;
+  gap: 24px;
+}
+
+/* ================= ICON ================= */
+
+.icon-box {
+
+  min-width: 58px;
+  height: 58px;
+
+  border-radius: 18px;
+
+  background: rgba(255,255,255,0.03);
+
+  border: 1px solid rgba(0,255,136,0.25);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #00ff88;
+
+  transition: 0.4s ease;
+}
+
+.exp-card:hover .icon-box,
+.achievement-card:hover .icon-box{
+  transform: rotate(-5deg) scale(1.05);
+}
+
+/* ================= TEXT ================= */
+
+.card-content h2,
+.achievement-header h2 {
+
+  font-family: "Cormorant Garamond", serif;
+
+  font-size: 30px;
+
+  font-weight: 700;
+
+  color: #ffffff;
+
+  line-height: 1.2;
+}
+
+.card-content h4 {
+
+  margin-top: 12px;
+
+  color: #00ff88;
+
+  font-size: 20px;
+
+  font-weight: 500;
+
+  font-family: "Inter", sans-serif;
+}
+
+.date {
+
+  display: inline-block;
+
+  margin-top: 12px;
+
+  font-size: 13px;
+
+  letter-spacing: 2px;
+
+  color: rgba(255,255,255,0.6);
+
+  font-family: "Inter", sans-serif;
+}
+
+.card-content ul {
+
+  margin-top: 28px;
+
+  padding-left: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.card-content li {
+
+  color: #d2d8e5;
+
+  line-height: 1.8;
+
+  font-size: 17px;
+
+  font-family: "Inter", sans-serif;
+}
+
+.card-content li::marker {
+  color: #00ff88;
+}
+
+/* ================= ACHIEVEMENTS ================= */
+
+.achievement-header {
+
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+
+  margin-bottom: 34px;
+}
+
+.achievement-list {
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 26px;
+}
+
+.achievement-item {
+
+  display: flex;
+
+  gap: 20px;
+
+  align-items: flex-start;
+}
+
+.achievement-item span {
+
+  color: #00ff88;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  letter-spacing: 2px;
+
+  margin-top: 4px;
+
+  font-family: "Inter", sans-serif;
+}
+
+.achievement-item p {
+
+  color: #d5dbea;
+
+  line-height: 1.7;
+
+  font-size: 18px;
+
+  font-family: "Inter", sans-serif;
+}
+
+/* ================= GLOW EFFECT ================= */
+
+.exp-card::before,
+.achievement-card::before {
+
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(
+    135deg,
+    rgba(0,255,136,0.05),
+    transparent,
+    rgba(0,140,255,0.04)
+  );
+
+  opacity: 0;
+
+  transition: 0.5s;
+
+  pointer-events: none;
+}
+
+.exp-card:hover::before,
+.achievement-card:hover::before{
+  opacity: 1;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1100px) {
+
+  .experience-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-tag{
+    font-size: 4rem;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .experience-section {
+    padding: 60px 22px;
+  }
+
+  .section-tag{
+    font-size: 3rem;
+    letter-spacing: 1px;
+  }
+
+  .section-tag::after{
+    width: 150px;
+  }
+
+  .exp-card {
+    flex-direction: column;
+  }
+
+  .card-content h2 {
+    font-size: 24px;
+  }
+
+  .achievement-item p,
+  .card-content li {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .section-tag{
+    font-size: 2.4rem;
+  }
+
+  .section-tag::after{
+    width: 120px;
+  }
+
+  .card-content h2,
+  .achievement-header h2{
+    font-size: 22px;
+  }
+
+  .card-content h4{
+    font-size: 17px;
+  }
+
+  .achievement-item p,
+  .card-content li{
+    font-size: 15px;
+  }
+}

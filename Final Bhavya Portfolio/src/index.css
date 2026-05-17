@@ -1,0 +1,42 @@
+/* ===== GLOBAL RESET + SMOOTH SCROLL + REVEAL ANIMATIONS ===== */
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html{
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px; /* offset for fixed navbar */
+}
+
+body{
+  background: #02040f;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+  /* NOTE: do NOT set overflow:hidden here — it blocks page scrolling */
+}
+
+/* Scroll-reveal: elements start hidden, JS adds .visible */
+.reveal{
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible{ opacity: 1; transform: translateY(0); }
+
+.reveal-left{
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal-left.visible{ opacity: 1; transform: translateX(0); }
+
+.reveal-right{
+  opacity: 0;
+  transform: translateX(50px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal-right.visible{ opacity: 1; transform: translateX(0); }

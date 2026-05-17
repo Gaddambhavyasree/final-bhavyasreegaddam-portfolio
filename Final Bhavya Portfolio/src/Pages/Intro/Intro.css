@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap');
+/* MAIN SCREEN */
+.intro-container{
+    width:100%;
+    height:100vh;
+    position:relative;
+    background:#02040f;
+    overflow:hidden;
+    transition:1s;
+}
+
+/* FADE OUT */
+.fade-out{
+    opacity:0;
+}
+
+/* GRID BACKGROUND */
+.grid{
+    position:absolute;
+    width:100%;
+    height:100%;
+
+    background-image:
+    linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+
+    background-size:45px 45px;
+}
+
+/* CENTER CONTENT */
+.content{
+    position:absolute;
+    top:38%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+}
+
+/* MAIN NAME */
+/* MAIN NAME */
+
+.heading{
+
+    font-size:72px;
+
+    font-weight:800;
+
+    letter-spacing:6px;
+
+    text-align:center;
+
+    font-family:'Montserrat',sans-serif;
+
+    color:#ffffff;
+
+    position:relative;
+
+    line-height:1.2;
+
+    /* clean elegant glow */
+
+    text-shadow:
+    0 0 10px rgba(255,255,255,0.12),
+    0 0 25px rgba(0,255,136,0.18);
+
+    /* smooth intro animation */
+
+    animation:
+    smoothZoom 1.6s ease,
+    floatText 4s ease-in-out infinite;
+}
+
+/* SMOOTH INTRO */
+
+@keyframes smoothZoom{
+
+    0%{
+        opacity:0;
+        transform:translateY(40px) scale(0.92);
+        letter-spacing:16px;
+    }
+
+    100%{
+        opacity:1;
+        transform:translateY(0) scale(1);
+        letter-spacing:6px;
+    }
+}
+
+/* FLOATING EFFECT */
+
+@keyframes floatText{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-8px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
+/* GREEN LINE */
+.green-line{
+    width:100%;
+    height:4px;
+    margin-top:10px;
+
+    background:#00ff99;
+
+    box-shadow:
+    0 0 10px #00ff99,
+    0 0 20px #00ff99,
+    0 0 40px #00ff99;
+
+    animation:lineGlow 2s infinite alternate;
+}
+
+/* SUBTEXT */
+.sub-text{
+    margin-top:25px;
+    color:#8b8b8b;
+    letter-spacing:8px;
+    font-size:24px;
+}
+
+/* TEXT INTRO */
+@keyframes zoomText{
+
+    0%{
+        opacity:0;
+        transform:scale(0.5);
+        letter-spacing:30px;
+    }
+
+    100%{
+        opacity:1;
+        transform:scale(1);
+        letter-spacing:10px;
+    }
+}
+
+/* LINE GLOW */
+@keyframes lineGlow{
+
+    from{
+        box-shadow:
+        0 0 5px #00ff99,
+        0 0 10px #00ff99;
+    }
+
+    to{
+        box-shadow:
+        0 0 20px #00ff99,
+        0 0 40px #00ff99,
+        0 0 60px #00ff99;
+    }
+}
+
+/* SHINE EFFECT */
+@keyframes shine{
+
+    0%{
+        background-position:-200px;
+    }
+
+    100%{
+        background-position:200px;
+    }
+}
+
+/* FLOATING */
+@keyframes floatText{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+.fade-out {
+  opacity: 0;
+  visibility: hidden;
+  transition: all 1s ease;
+}

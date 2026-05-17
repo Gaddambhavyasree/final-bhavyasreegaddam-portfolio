@@ -1,0 +1,33 @@
+/* Footer.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+.footer{
+
+    width:100%;
+
+    background:#020817;
+}
+
+/* FOOTER TEXT */
+
+.footer-bottom{
+
+    width:100%;
+
+    padding:25px 0;
+
+    text-align:center;
+
+    border-top:1px solid rgba(255,255,255,0.06);
+
+    color:#8f9bb3;
+
+    font-size:14px;
+
+    letter-spacing:1px;
+
+    font-family:'Montserrat', sans-serif;
+
+    background:#020817;
+}

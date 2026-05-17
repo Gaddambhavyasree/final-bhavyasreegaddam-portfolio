@@ -1,0 +1,296 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap');
+/* ================= SECTION ================= */
+
+.skills-section{
+  width: 100%;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(0,255,120,0.06), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(0,140,255,0.05), transparent 30%),
+    #020817;
+
+  padding: 90px 70px;
+  overflow: hidden;
+  color: white;
+}
+
+/* ================= TITLE ================= */
+
+.skills-top{
+  margin-bottom: 65px;
+}
+
+.skills-subtitle{
+  font-size: 5.2rem;
+
+  font-family: 'Cormorant Garamond', serif;
+
+  font-weight: 700;
+
+  letter-spacing: 1px;
+  margin-left: 600px;
+  color: #ffffff;
+
+  position: relative;
+
+  display: inline-block;
+
+  margin-bottom: 20px;
+
+  text-shadow:
+    0 0 10px rgba(255,255,255,0.15),
+    0 0 25px rgba(255,255,255,0.08);
+}
+
+
+/* green underline */
+
+.skills-subtitle::after{
+  content: "";
+
+  position: absolute;
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  bottom: -12px;
+
+  width: 145px;
+
+  height: 4px;
+
+  border-radius: 50px;
+
+  background: linear-gradient(
+    to right,
+    transparent,
+    #00ff88,
+    transparent
+  );
+
+  box-shadow: 0 0 12px rgba(0,255,136,0.7);
+}
+/* ================= GRID ================= */
+
+.skills-container{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+}
+
+/* ================= CARD ================= */
+
+.skill-card{
+  position: relative;
+
+  background: rgba(8, 15, 35, 0.9);
+
+  border: 1px solid rgba(255,255,255,0.07);
+
+  border-radius: 28px;
+
+  padding: 30px;
+
+  min-height: 340px;
+
+  transition: all 0.45s ease;
+
+  backdrop-filter: blur(12px);
+
+  overflow: hidden;
+}
+
+/* glow effect */
+
+.skill-card::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(0,255,136,0.08),
+    transparent,
+    rgba(0,140,255,0.05)
+  );
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.skill-card:hover::before{
+  opacity: 1;
+}
+
+.skill-card:hover{
+  transform: translateY(-12px);
+
+  border-color: rgba(0,255,136,0.4);
+
+  box-shadow:
+    0 0 20px rgba(0,255,136,0.08),
+    0 20px 40px rgba(0,0,0,0.45);
+}
+
+/* highlighted card */
+
+.active-card{
+  border: 1px solid rgba(0,255,136,0.45);
+
+  box-shadow:
+    0 0 25px rgba(0,255,136,0.08);
+}
+
+/* ================= TOP ================= */
+
+.card-top{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 38px;
+}
+
+.icon-box{
+  width: 64px;
+  height: 64px;
+
+  border-radius: 20px;
+
+  background: rgba(255,255,255,0.03);
+
+  border: 1px solid rgba(0,255,136,0.25);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #00ff88;
+
+  transition: 0.4s ease;
+}
+
+.skill-card:hover .icon-box{
+  transform: rotate(-5deg) scale(1.05);
+}
+
+.card-top span{
+  font-size: 13px;
+  font-family: 'Outfit', sans-serif;
+  letter-spacing: 2px;
+  color: rgba(255,255,255,0.55);
+}
+
+/* ================= HEADINGS ================= */
+
+
+/* ================= HEADINGS ================= */
+
+.skill-card h2{
+
+  font-size: 2.2rem;
+
+  margin-bottom: 28px;
+
+  font-family: 'Cormorant Garamond', serif;
+
+  font-weight: 700;
+
+  color: #00ff88;
+
+  text-shadow:
+    0 0 10px rgba(0,255,136,0.25);
+
+  transition: 0.35s ease;
+}
+
+/* heading hover glow */
+
+.skill-card:hover h2{
+
+  text-shadow:
+    0 0 12px rgba(0,255,136,0.45),
+    0 0 24px rgba(0,255,136,0.2);
+}
+
+/* ================= TAGS ================= */
+
+.tags{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tags span{
+  padding: 10px 16px;
+
+  border-radius: 12px;
+
+  background: rgba(255,255,255,0.03);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  color: rgba(255,255,255,0.88);
+
+  font-size: 17px;
+
+  font-family: 'Outfit', sans-serif;
+
+  font-weight: 400;
+
+  transition: all 0.35s ease;
+}
+
+.tags span:hover{
+  background: #00ff88;
+
+  color: #02111d;
+
+  border-color: #00ff88;
+
+  transform: translateY(-3px);
+
+  cursor: pointer;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width: 1200px){
+
+  .skills-container{
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 768px){
+
+  .skills-section{
+    padding: 70px 22px;
+  }
+
+  .skills-container{
+    grid-template-columns: 1fr;
+  }
+
+  .skills-subtitle{
+    font-size: 3rem;
+  }
+
+  .skill-card{
+    min-height: auto;
+  }
+}
+
+@media(max-width: 480px){
+
+  .skills-subtitle{
+    font-size: 2.4rem;
+  }
+
+  .skill-card h2{
+    font-size: 1.8rem;
+  }
+
+  .tags span{
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+}
